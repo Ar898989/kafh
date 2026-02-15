@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کافه فردو | قالب حرفه‌ای</title>
+    <!-- فونت وزیرمتن -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- فونت‌آسام -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- فایل استایل اصلی -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- هدر -->
+    <header id="header">
+        <div class="container header-content">
+            <div class="logo">فردو</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#home" class="active">خانه</a></li>
+                    <li><a href="#menu">منو</a></li>
+                </ul>
+            </nav>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- قهرمان با پارالاکس -->
+    <section id="home" class="hero">
+        <div class="parallax-bg" id="parallax"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>فردو</h1>
+            <p>جایی برای قهوه، دوستی و آرامش</p>
+            <a href="#menu" class="btn">مشاهده منو</a>
+        </div>
+    </section>
+
+    <!-- آمار -->
+    <div class="container">
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="stat1" data-target="5">0</div>
+                <div class="stat-label">سال تجربه</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="stat2" data-target="100">0</div>
+                <div class="stat-label">نوع نوشیدنی</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="stat3" data-target="10000">0</div>
+                <div class="stat-label">مشتری راضی</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="stat4" data-target="00">0</div>
+                <div class="stat-label">رویدادهای ویژه</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- منو بدون تصاویر و با دسته‌بندی به‌روز -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">منوی فردو</h2>
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">همه</button>
+                <button class="filter-btn" data-filter="coffee">قهوه</button>
+                <button class="filter-btn" data-filter="iced">آیس‌ها</button>
+                <button class="filter-btn" data-filter="shake">شیک‌ها</button>
+                <button class="filter-btn" data-filter="cold">نوشیدنی‌های سرد</button>
+                <button class="filter-btn" data-filter="dessert">دسر</button>
+            </div>
+            <div class="menu-grid">
+                <!-- قهوه -->
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-content">
+                        <h3>اسپرسو</h3>
+                        <p>یک شات اسپرسوی غلیظ و خوش عطر</p>
+                        <span class="price">۲۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-content">
+                        <h3>لاته</h3>
+                        <p>اسپرسو با شیر گرم و فوم نرم</p>
+                        <span class="price">۳۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-content">
+                        <h3>کاپوچینو</h3>
+                        <p>اسپرسو، شیر گرم و کف غلیظ</p>
+                        <span class="price">۳۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+
+                <!-- آیس‌ها -->
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>آمریکانو</h3>
+                        <p>سایز ۳۰/۴۰: ۹۰,۰۰۰ تومان<br>سایز ۴۰/۶۰: ۱۰۸,۰۰۰ تومان<br>۱۰۰ عربیکا: ۱۳۴,۰۰۰ تومان</p>
+                        <span class="price">از ۹۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>لته</h3>
+                        <p>سایز ۳۰/۴۰: ۱۴۰,۰۰۰ تومان<br>سایز ۴۰/۶۰: ۱۴۵,۰۰۰ تومان<br>۱۰۰ عربیکا: ۱۵۰,۰۰۰ تومان</p>
+                        <span class="price">از ۱۴۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>آیس کارامل ماکیاتو</h3>
+                        <p>سایز ۳۰/۷۰: ۱۴۰,۰۰۰ تومان</p>
+                        <span class="price">۱۴۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>آیس موکا</h3>
+                        <p>سایز ۳۰/۷۰: ۱۴۰,۰۰۰ تومان</p>
+                        <span class="price">۱۴۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>فراپاچینو</h3>
+                        <p>سایز ۳۰/۷۰: ۱۶۰,۰۰۰ تومان</p>
+                        <span class="price">۱۶۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>تفاوت قهوه (۴۰/۶۰)</h3>
+                        <p>هزینه اضافه برای ارتقاء قهوه</p>
+                        <span class="price">۲۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>تفاوت قهوه (۱۰۰ عربیکا)</h3>
+                        <p>هزینه اضافه برای ارتقاء به عربیکا</p>
+                        <span class="price">۳۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="iced">
+                    <div class="menu-card-content">
+                        <h3>تفاوت سیروپ</h3>
+                        <p>هزینه اضافه برای افزودن سیروپ</p>
+                        <span class="price">۲۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+
+                <!-- شیک‌ها -->
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>موز نوتلا</h3>
+                        <p>شیک موز تازه با سس نوتلا و خامه فرم گرفته</p>
+                        <span class="price">۱۸۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>موز گردو</h3>
+                        <p>شیک موز با گردوی خرد شده و شیر</p>
+                        <span class="price">۱۸۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>توت فرنگی</h3>
+                        <p>شیک با توت فرنگی تازه و بستنی وانیلی</p>
+                        <span class="price">۱۶۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>نوتلا</h3>
+                        <p>شیک شکلاتی با خامه نوتلا و فندق</p>
+                        <span class="price">۱۷۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>بادام زمینی</h3>
+                        <p>شیک با کره بادام زمینی و شیر</p>
+                        <span class="price">۱۷۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>لوتوس</h3>
+                        <p>شیک با بیسکوییت لوتوس و خامه کارامل</p>
+                        <span class="price">۱۷۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="shake">
+                    <div class="menu-card-content">
+                        <h3>شکلات</h3>
+                        <p>شیک شکلاتی کلاسیک با سس شکلات</p>
+                        <span class="price">۱۶۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+
+                <!-- نوشیدنی‌های سرد -->
+                <div class="menu-card" data-category="cold">
+                    <div class="menu-card-content">
+                        <h3>لیموناد</h3>
+                        <p>لیموناد تازه و خنک با طعم طبیعی لیمو ترش</p>
+                        <span class="price">۱۳۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="cold">
+                    <div class="menu-card-content">
+                        <h3>موهیتو</h3>
+                        <p>نوشیدنی گازدار با نعناع تازه، لیمو و یخ</p>
+                        <span class="price">۱۳۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="cold">
+                    <div class="menu-card-content">
+                        <h3>هایپ</h3>
+                        <p>نوشیدنی انرژیزا با طعم مرکبات و گازدار</p>
+                        <span class="price">۱۳۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+
+                <!-- دسرها (یک آیتم کوکی‌ها + کیک گردو) -->
+                <div class="menu-card" data-category="dessert">
+                    <div class="menu-card-content">
+                        <h3>کوکی‌ها</h3>
+                        <p>
+                            کوکی ترک دار: ۱۲,۰۰۰ تومان<br>
+                            فندوقی: ۸۰,۰۰۰ تومان<br>
+                            شکلاتی: ۸۰,۰۰۰ تومان<br>
+                            رژیمی: ۷۰,۰۰۰ تومان<br>
+                            نوتلا: ۱۲۵,۰۰۰ تومان
+                        </p>
+                        <span class="price">از ۱۲,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="dessert">
+                    <div class="menu-card-content">
+                        <h3>کیک گردو</h3>
+                        <p>کیک سنتی با گردوی فراوان و طعم دارچین</p>
+                        <span class="price">۲۲۰,۰۰۰ تومان</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>فردو</h3>
+                    <p>جایی برای قهوه، دوستی و آرامش. از سال ۱۳۹۰ میزبان لحظات خوش شما بوده‌ایم.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>ساعات کاری</h3>
+                    <ul>
+                        <li>همه‌روزه: ۶:۰۰ صبح تا ۲۳:۰۰ شب</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+            </div>
+        </div>
+    </footer>
+
+    <!-- دکمه بازگشت به بالا -->
+    <div class="progress-wrap" id="progressWrap">
+        <svg class="progress-circle" width="50" height="50">
+            <circle cx="25" cy="25" r="20"></circle>
+        </svg>
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- فایل اسکریپت اصلی -->
+    <script src="script.js"></script>
+</body>
+</html>
